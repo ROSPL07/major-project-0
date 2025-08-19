@@ -1,0 +1,421 @@
+/* Form and list styles */
+.form, .list {
+  padding: 12px;
+}
+
+.item {
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.remove {
+  background: #ef4444;
+  color: #fff;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Upload Dropzone */
+.upload-container {
+  margin: 20px 0;
+}
+
+.dropzone {
+  border: 2px dashed #aaa;
+  border-radius: 8px;
+  padding: 30px 20px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  background-color: #f9f9f9;
+  color: #666;
+}
+
+.dropzone.dragging {
+  border-color: #4a90e2;
+  background-color: rgba(74, 144, 226, 0.1);
+}
+
+.dropzone svg {
+  color: #888;
+  margin-bottom: 10px;
+}
+
+.dropzone p {
+  margin: 5px 0;
+}
+
+.dropzone .small {
+  font-size: 0.9rem;
+  color: #888;
+}
+
+.file-info {
+  margin-top: 15px;
+  padding: 10px;
+  background-color: #f0f0f0;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Processing Indicator */
+.processing-indicator {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+  gap: 15px;
+}
+
+.spinner {
+  width: 40px;
+  height: 40px;
+  border: 4px solid rgba(0, 0, 0, 0.1);
+  border-radius: 50%;
+  border-top-color: #4a90e2;
+  animation: spin 1s ease-in-out infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Medicine Cards */
+.medicines-section {
+  margin: 20px 0;
+}
+
+.medicine-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin: 15px 0;
+}
+
+.medicine-card-container {
+  margin-bottom: 15px;
+  position: relative;
+}
+
+.remove-button {
+  background: #ef4444;
+  color: #fff;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 10;
+}
+
+.match-info {
+  background-color: #f0f7ff;
+  border-radius: 8px 8px 0 0;
+  padding: 8px 12px;
+  font-size: 0.85rem;
+  color: #555;
+  border: 1px solid #ddd;
+  border-bottom: none;
+}
+
+.match-label {
+  font-weight: 500;
+  margin-right: 5px;
+}
+
+.original-name {
+  font-style: italic;
+  margin-right: 10px;
+}
+
+.match-score {
+  background-color: #e6f4ea;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-weight: 500;
+  color: #137333;
+}
+
+.medicine-card {
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+  background-color: #fff;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+.medicine-card:hover {
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+.medicine-card.accepted {
+  border-left: 5px solid #4caf50;
+}
+
+.medicine-card.rejected {
+  border-left: 5px solid #f44336;
+  opacity: 0.7;
+}
+
+.medicine-card-container .medicine-card {
+  border-top-left-radius: 0;
+  border-top-right-radius: 0;
+}
+
+.medicine-cards > .medicine-card {
+  border-radius: 8px;
+}
+
+.medicine-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.medicine-summary {
+  flex: 1;
+  min-width: 250px;
+}
+
+.medicine-basic-info {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.field {
+  margin-bottom: 15px;
+}
+
+.field label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 500;
+  color: #444;
+  font-size: 0.95rem;
+}
+
+.field input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  transition: all 0.2s ease;
+}
+
+.field input:focus {
+  outline: none;
+  border-color: #673ab7;
+  box-shadow: 0 0 0 2px rgba(103, 58, 183, 0.1);
+}
+
+.card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin-top: 10px;
+}
+
+/* Medicine Details Section */
+.medicine-details {
+  margin-top: 20px;
+  padding: 20px;
+  border-top: 1px solid #eee;
+  background-color: #f9f9f9;
+  border-radius: 0 0 8px 8px;
+}
+
+.medicine-details .detail-section {
+  margin-bottom: 20px;
+  padding: 15px;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.medicine-details .detail-section:last-child {
+  margin-bottom: 0;
+}
+
+.medicine-details h3 {
+  font-size: 1.1rem;
+  margin-bottom: 12px;
+  color: #333;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #eee;
+}
+
+.medicine-details p {
+  margin: 0;
+  line-height: 1.6;
+  color: #555;
+  font-size: 0.95rem;
+}
+
+/* Button variants */
+.button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.button:active {
+  transform: translateY(0);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.fetch-button {
+  background-color: #673ab7;
+  color: white;
+}
+
+.fetch-button:hover {
+  background-color: #5e35b1;
+}
+
+.toggle-details-button {
+  background-color: #ff9800;
+  color: white;
+}
+
+.toggle-details-button:hover {
+  background-color: #f57c00;
+}
+
+.toggle-details-button.expanded {
+  background-color: #ff5722;
+}
+
+.toggle-button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.2s;
+  background-color: #f0f0f0;
+  color: #333;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.toggle-button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.toggle-button.accepted {
+  background-color: #4caf50;
+  color: white;
+}
+
+.toggle-button.rejected {
+  background-color: #f44336;
+  color: white;
+}
+
+.save-button {
+  margin-top: 20px;
+  background-color: #10b981;
+}
+
+.error-message {
+  color: #f44336;
+  margin-top: 8px;
+  font-size: 14px;
+}
+
+.no-medicines {
+  padding: 20px;
+  text-align: center;
+  color: #666;
+  font-style: italic;
+}
+
+/* Toast Notifications */
+.toast-container {
+  position: fixed;
+  bottom: 80px;
+  left: 0;
+  right: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  z-index: 1000;
+}
+
+.toast {
+  min-width: 250px;
+  max-width: 90%;
+  padding: 12px 15px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  animation: slideUp 0.3s ease-out forwards;
+}
+
+.toast.success {
+  background-color: #10b981;
+  color: white;
+}
+
+.toast.error {
+  background-color: #ef4444;
+  color: white;
+}
+
+.toast-content {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.toast-close {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+  padding: 0 5px;
+}
+
+@keyframes slideUp {
+  from { transform: translateY(100%); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
